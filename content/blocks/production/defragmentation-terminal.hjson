@@ -13,11 +13,8 @@ requirements: [
 squareSprite: false
 consumes: {
   power: 1.5
-  items: [
-    state-drive-1-0/40
-    state-drive-1-1/40
-  ]
 }
+itemConsumer: state-drive-1-1/40
 itemCapacity:40
 drawer: {
   type: DrawMulti
